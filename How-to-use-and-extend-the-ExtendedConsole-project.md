@@ -24,4 +24,4 @@ Such a method can be as simple as this:
         );
     }
 
-Of course, you can use the `ReadUntilConverted<T>`, `ReadStruct<T>` and `ReadClass<T>` methods to parse user input into your own types - as long as you can provide a method that can take in a `string` and return a `(string, T)` - which shouldn't be too hard to do, as shown in the already existing read methods.
+Of course, you can use the `ReadUntilConverted<T>`, `ReadStruct<T>` and `ReadClass<T>` methods to parse user input into your own types - as long as you can provide a method that can take in a `string` and return a `(bool, T)` - which shouldn't be too hard to do, as shown in the already existing read methods.
