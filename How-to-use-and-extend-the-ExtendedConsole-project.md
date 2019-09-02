@@ -1,6 +1,6 @@
 The **_ExtendedConsole_** project was designed to provide easy-to-use solutions for problems I've found annoying over the years when creating .Net console applications.
 
-However, it's other goal is to provide an easy-to-extend class - and to do that, I've had to create it's main public class - `ExConsole` - as a non-static class - so in order to use it, you will first have to create an instance of it.  
+However, it's other goal is to provide an easy-to-extend class - and to do that, I've had to create it's main public class, `ExConsole`, as a non-static class - so in order to use it, you will first have to create an instance of it.  
 Having said that, it's only constructor is the default, parameterless constructor so it's still as simple as can be.
 
 So once you've created your instance you can use it to write texts with inline color changes using the `Write` and `WriteLine` methods - for example `exConsole.WriteLine("Hello <c f='magenta'>world!</c>");`.  
