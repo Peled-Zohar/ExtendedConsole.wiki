@@ -29,6 +29,9 @@ The other overload takes in the action to perform when the user selects an optio
         ("Do that" () => DoThat())
     );
 
+This option also returns the zero-based index of the option the user selected.
+
+### For more code samples:
 
 Side by side with the **_ExtendedConsole_** project there's a project called _**UsingExtendedConsole**_ that contains simple code examples for how to use the different methods of the **_ExtendedConsole_** project.  
 It shows how to use markup for writing to console, how to use menus, how to clear console lines and how to read and parse user input.
