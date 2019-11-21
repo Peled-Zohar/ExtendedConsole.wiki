@@ -10,7 +10,8 @@ Such a method can be as simple as this:
 
     public static float ReadFloat(this ExConsole self, string title)
     {
-        return self.ReadUntilConverted(
+        return ExConsoleRead.ReadUntilConverted(
+            self,
             title,
             title,
             str => (float.TryParse(str, out float res), res)
